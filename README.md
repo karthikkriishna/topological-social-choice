@@ -18,7 +18,7 @@ by searching every rule in the small cases.
 ## What I found
 
 1. **The spaces have the right shape.** The space of rankings is a circle for 3 alternatives, a 2-sphere for 4
-   and a 3-sphere for 5. The space of profiles has H_{m−2} = ℤᵏ, one copy of ℤ per voter, in every case computed.
+   and a 3-sphere for 5. The space of profiles has Betti number k in dimension m−2, one per voter, in every case computed, matching Baryshnikov's H_{m−2} = ℤᵏ.
 2. **Arrow's theorem holds in every case small enough to search completely.** For 3 alternatives and 2 voters
    there are 4,096 rules satisfying independence of irrelevant alternatives (IIA). 94 of them always produce a
    valid ranking, and adding the Pareto condition leaves only the 2 dictatorships. The same holds for 3 voters
